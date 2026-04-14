@@ -2,6 +2,20 @@
 
 Forge is a single binary that replaces multiple tools in your developer workflow. It orchestrates dev servers, manages environments, runs scripts, and checks system health.
 
+## Installation
+
+### One-liner (requires Rust/Cargo)
+```bash
+curl -fsSL https://raw.githubusercontent.com/kharonsec/forge/master/install.sh | bash
+```
+
+### Manual
+```bash
+git clone https://github.com/kharonsec/forge.git
+cd forge
+./install.sh
+```
+
 ## Commands
 
 - `forge init <template>`: Scaffold a new project (rust-api, react-app, go-cli).

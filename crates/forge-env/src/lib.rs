@@ -82,6 +82,17 @@ pub fn set(key_value: String) -> Result<()> {
     Ok(())
 }
 
+pub fn get(key: String) -> Result<()> {
+    let secrets = load_secrets().unwrap_or_default();
+    match secrets.get(&key) {
+        Some(value) => {
+            println!("{}", value);
+            Ok(())
+        }
+        None => anyhow::bail!("Secret '{}' not found", key),
+    }
+}
+
 pub fn pull(env: String) -> Result<()> {
     println!("Pulling env from {}... (stub)", env.yellow());
     Ok(())

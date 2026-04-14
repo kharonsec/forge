@@ -45,6 +45,7 @@ enum Commands {
 #[derive(Subcommand)]
 enum EnvCommands {
     Set { key_value: String },
+    Get { key: String },
     Pull { env: String },
     Push { env: String },
     Diff { env: String },
@@ -63,6 +64,7 @@ async fn main() -> Result<()> {
         Commands::Env { action } => {
             match action {
                 Some(EnvCommands::Set { key_value }) => forge_env::set(key_value)?,
+                Some(EnvCommands::Get { key }) => forge_env::get(key)?,
                 Some(EnvCommands::Pull { env }) => forge_env::pull(env)?,
                 Some(EnvCommands::Push { env }) => forge_env::push(env)?,
                 Some(EnvCommands::Diff { env }) => forge_env::diff(env)?,
