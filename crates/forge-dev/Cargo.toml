@@ -1,0 +1,11 @@
+[package]
+name = "forge-dev"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+anyhow.workspace = true
+forge-core = { path = "../forge-core" }
+tokio = { workspace = true, features = ["process", "sync", "rt", "macros", "signal"] }
+console.workspace = true
+colored.workspace = true

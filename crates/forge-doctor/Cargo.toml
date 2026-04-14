@@ -1,0 +1,11 @@
+[package]
+name = "forge-doctor"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+anyhow.workspace = true
+forge-core = { path = "../forge-core" }
+console.workspace = true
+indicatif.workspace = true
+colored.workspace = true

@@ -1,0 +1,24 @@
+[package]
+name = "forge-cli"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+tokio.workspace = true
+indicatif.workspace = true
+console.workspace = true
+colored.workspace = true
+
+forge-core = { path = "../forge-core" }
+forge-dev = { path = "../forge-dev" }
+forge-db = { path = "../forge-db" }
+forge-test = { path = "../forge-test" }
+forge-deploy = { path = "../forge-deploy" }
+forge-env = { path = "../forge-env" }
+forge-doctor = { path = "../forge-doctor" }
+forge-init = { path = "../forge-init" }
+forge-ci = { path = "../forge-ci" }
+forge-link = { path = "../forge-link" }
+forge-script = { path = "../forge-script" }

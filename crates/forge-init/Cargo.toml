@@ -1,0 +1,11 @@
+[package]
+name = "forge-init"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+anyhow.workspace = true
+forge-core = { path = "../forge-core" }
+console.workspace = true
+indicatif.workspace = true
+tokio = { workspace = true, features = ["time"] }
